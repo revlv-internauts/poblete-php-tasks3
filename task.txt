@@ -1,0 +1,25 @@
+----- COMMAND DATE -----
+SELECT datetime(created_at, 'unixepoch') FROM students_table;
+----- ENDENDENDEND -----
+
+PHP Exercise: Build a Tiny “Students” API with PDO + SQLite (Create & List)
+
+Design a minimal API using pure PHP, PDO, and SQLite.
+You will implement only two operations:
+
+GET /index.php → return all students
+
+POST /index.php → insert a new student record
+
+Database Specification
+
+    Database file: students.db (SQLite)
+
+Table: students
+
+    id — INTEGER PRIMARY KEY AUTOINCREMENT
+    first_name — TEXT NOT NULL
+    last_name — TEXT NOT NULL
+    middle_name — TEXT NOT NULL
+    age — INTEGER NOT NULL
+    created_at - INTEGER (save as a unix timestamp)
